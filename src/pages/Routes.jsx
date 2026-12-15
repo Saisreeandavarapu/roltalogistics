@@ -17,26 +17,29 @@ export default function Routes() {
       origin: 'HYDERABAD',
       destination: 'BHUBANESWAR',
       isDaily: true,
+      transitTime: '3–5 Days',
       highlights: [
         'Dedicated daily FTL truck dispatches',
         'Direct connection between Telangana & Odisha hubs',
-        'Full load multi-axle freight capacity',
+        'Operational facility available in Bhubaneswar',
       ],
     },
     {
       origin: 'HYDERABAD',
       destination: 'KOLKATA',
       isDaily: true,
+      transitTime: '6–7 Days',
       highlights: [
         'High-density commercial transportation corridor',
         'Direct interstate industrial cargo movement',
-        'Un-transshipped full truck loads',
+        'Operational facility available in Kolkata',
       ],
     },
     {
       origin: 'HYDERABAD',
       destination: 'SILIGURI',
       isDaily: true,
+      transitTime: '8–10 Days',
       highlights: [
         'North Bengal strategic gateway connection',
         'Long-haul full truck load specialization',
@@ -47,6 +50,7 @@ export default function Routes() {
       origin: 'HYDERABAD',
       destination: 'GUWAHATI',
       isDaily: true,
+      transitTime: '10–11 Days',
       highlights: [
         'Northeast commercial supply chain link',
         'Direct dedicated truck transportation',
@@ -63,7 +67,7 @@ export default function Routes() {
     },
     {
       region: 'Southern Commercial Hubs',
-      cities: 'Bengaluru, Chennai, Vijayawada, Vizag',
+      cities: 'Bengaluru, Vijayawada, Vizag',
       description: 'Dedicated vehicle transportation across major southern commercial centers.',
     },
     {
@@ -130,17 +134,25 @@ export default function Routes() {
               </div>
             </div>
 
-            <p className="text-gray-700 text-sm sm:text-base leading-relaxed max-w-3xl mb-8">
-              Our central hub in Hyderabad handles daily full-truck load movement to major eastern and northeastern commercial gateways, ensuring dependable schedules for industrial consignors.
+            <p className="text-gray-700 text-sm sm:text-base leading-relaxed max-w-3xl mb-6">
+              Our central hub in Hyderabad handles daily full-truck load movement to major eastern and northeastern commercial gateways, supported by operational facilities in Bhubaneswar and Kolkata to ensure dependable schedules for industrial consignors.
             </p>
+
+            {/* Operational Facilities Strip */}
+            <div className="mb-8 p-4 bg-[#F7F9FC] border border-gray-200 flex flex-wrap items-center gap-3 text-xs">
+              <span className="font-extrabold text-[#111827] uppercase tracking-wider">Operational Facilities:</span>
+              <span className="px-2.5 py-1 bg-white border border-gray-200 font-bold text-[#2567A8]">Hyderabad (Central Hub)</span>
+              <span className="px-2.5 py-1 bg-white border border-gray-200 font-bold text-[#2567A8]">Bhubaneswar Facility</span>
+              <span className="px-2.5 py-1 bg-white border border-gray-200 font-bold text-[#2567A8]">Kolkata Facility</span>
+            </div>
 
             {/* Visual Route Diagram with progressive cards */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
-                { city: 'BHUBANESWAR', state: 'Odisha', role: 'Eastern Commercial Corridor' },
-                { city: 'KOLKATA', state: 'West Bengal', role: 'Major Industrial Metro' },
-                { city: 'SILIGURI', state: 'North Bengal', role: 'Northeast Transit Gateway' },
-                { city: 'GUWAHATI', state: 'Assam', role: 'Northeast Commercial Center' },
+                { city: 'BHUBANESWAR', state: 'Odisha', role: 'Eastern Commercial Corridor • Facility', transit: '3–5 Days' },
+                { city: 'KOLKATA', state: 'West Bengal', role: 'Major Industrial Metro • Facility', transit: '6–7 Days' },
+                { city: 'SILIGURI', state: 'North Bengal', role: 'Northeast Freight Gateway', transit: '8–10 Days' },
+                { city: 'GUWAHATI', state: 'Assam', role: 'Northeast Commercial Center', transit: '10–11 Days' },
               ].map((dest, idx) => (
                 <div
                   key={idx}
@@ -152,7 +164,7 @@ export default function Routes() {
                   <div>
                     <div className="flex items-center justify-between text-[10px] font-bold text-gray-400 mb-2">
                       <span>DESTINATION {idx + 1}</span>
-                      <span className="text-[#2567A8]">DAILY FTL</span>
+                      <span className="text-[#2567A8]">{dest.transit}</span>
                     </div>
                     <h3 className="text-lg font-extrabold text-[#111827] group-hover:text-[#2567A8] transition-colors">{dest.city}</h3>
                     <p className="text-xs text-[#2567A8] font-bold mt-0.5">{dest.state}</p>

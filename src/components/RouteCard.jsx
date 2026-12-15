@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
-export default function RouteCard({ origin, destination, isDaily, highlights }) {
+export default function RouteCard({ origin, destination, isDaily, transitTime, highlights }) {
   return (
     <div className="bg-white border border-gray-200 p-6 shadow-xs hover:shadow-md hover:border-[#2567A8]/50 hover:-translate-y-[3px] transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] relative group flex flex-col justify-between">
       <div>
@@ -41,7 +41,7 @@ export default function RouteCard({ origin, destination, isDaily, highlights }) 
         </div>
 
         {/* Route Info Details */}
-        <div className="bg-[#F7F9FC] border border-gray-100 p-3.5 mb-4 text-xs grid grid-cols-2 gap-2 text-gray-700">
+        <div className={`bg-[#F7F9FC] border border-gray-100 p-3.5 mb-4 text-xs grid gap-2 text-gray-700 ${transitTime ? 'grid-cols-2 sm:grid-cols-3' : 'grid-cols-2'}`}>
           <div>
             <span className="text-gray-400 block text-[10px] uppercase font-bold">Service Type</span>
             <span className="font-bold text-[#111827]">Full Truck Load (FTL)</span>
@@ -50,6 +50,12 @@ export default function RouteCard({ origin, destination, isDaily, highlights }) 
             <span className="text-gray-400 block text-[10px] uppercase font-bold">Vehicle Type</span>
             <span className="font-bold text-[#111827]">Dedicated Freight Trucks</span>
           </div>
+          {transitTime && (
+            <div className="col-span-2 sm:col-span-1">
+              <span className="text-gray-400 block text-[10px] uppercase font-bold">Estimated Transit</span>
+              <span className="font-bold text-[#2567A8]">{transitTime}</span>
+            </div>
+          )}
         </div>
 
         {/* Route Features */}

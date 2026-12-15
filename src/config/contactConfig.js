@@ -43,6 +43,13 @@ export const CONTACT_CONFIG = {
     'Guwahati',
   ],
 
+  // Operational facilities & hubs
+  facilities: [
+    'Hyderabad (Central Hub)',
+    'Bhubaneswar',
+    'Kolkata',
+  ],
+
   // Google Maps verified office location
   mapsUrl: 'https://maps.app.goo.gl/VQC5jycFRkww5GW39',
 

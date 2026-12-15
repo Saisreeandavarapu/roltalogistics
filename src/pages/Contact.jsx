@@ -186,6 +186,24 @@ export default function Contact() {
                     ))}
                   </div>
                 </div>
+
+                {/* Operational Facilities */}
+                <div className="pt-3 border-t border-gray-100">
+                  <div className="flex items-center space-x-2 text-xs font-bold text-[#2567A8] uppercase tracking-wider mb-2.5">
+                    <Building2 className="w-3.5 h-3.5" />
+                    <span>Operational Facilities</span>
+                  </div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {CONTACT_CONFIG.facilities.map((facility, idx) => (
+                      <span
+                        key={idx}
+                        className="inline-flex items-center px-2.5 py-1 bg-[#F7F9FC] border border-gray-200 text-xs font-semibold text-gray-800"
+                      >
+                        {facility}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               </div>
 
               {/* PROMINENT WHATSAPP CONTACT BUTTON (Section 3 Requirement) */}

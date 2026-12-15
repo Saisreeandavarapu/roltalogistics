@@ -21,36 +21,40 @@ export default function Home() {
       origin: 'HYDERABAD',
       destination: 'BHUBANESWAR',
       isDaily: true,
+      transitTime: '3–5 Days',
       highlights: [
         'Daily dedicated FTL movement',
         'Direct interstate truck transport',
-        'Full vehicle capacity loading',
+        'Operational facility in Bhubaneswar',
       ],
     },
     {
       origin: 'HYDERABAD',
       destination: 'KOLKATA',
       isDaily: true,
+      transitTime: '6–7 Days',
       highlights: [
         'Regular commercial cargo link',
         'Dedicated multi-axle freight trucks',
-        'Direct business corridor route',
+        'Operational facility in Kolkata',
       ],
     },
     {
       origin: 'HYDERABAD',
       destination: 'SILIGURI',
       isDaily: true,
+      transitTime: '8–10 Days',
       highlights: [
         'Strategic North Bengal connection',
         'Full load long-haul specialization',
-        'Dependable highway transit',
+        'Dependable highway movement',
       ],
     },
     {
       origin: 'HYDERABAD',
       destination: 'GUWAHATI',
       isDaily: true,
+      transitTime: '10–11 Days',
       highlights: [
         'Northeast gateway FTL corridor',
         'Direct full-truck transportation',

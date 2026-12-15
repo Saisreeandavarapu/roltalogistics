@@ -159,7 +159,7 @@ export default function About() {
                 </div>
                 <h3 className="text-lg font-bold text-[#111827] mb-3 group-hover:text-[#2567A8] transition-colors">Where We Operate</h3>
                 <p className="text-gray-600 text-xs sm:text-sm leading-relaxed">
-                  We provide truck transportation across all over India, with primary daily movement involving Hyderabad, Bhubaneswar, Kolkata, Siliguri, and Guwahati.
+                  We provide truck transportation across all over India, with primary daily movement involving Hyderabad, Bhubaneswar, Kolkata, Siliguri, and Guwahati, supported by dedicated facilities in Hyderabad, Bhubaneswar, and Kolkata.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-gray-100 text-xs font-bold text-[#2567A8]">
