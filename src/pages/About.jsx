@@ -63,7 +63,7 @@ export default function About() {
               </h2>
 
               <p className="text-gray-700 leading-relaxed text-sm sm:text-base">
-                roltaLogistics is an established transport organization providing Full Truck Load (FTL) logistics services across India. We focus strictly on heavy truck movements, offering dedicated vehicle capacity for businesses that require full-vehicle freight transportation.
+                <strong>ROLTA LOGISTICS PRIVATE LIMITED</strong> (roltaLogistics) is an established transport organization registered in Hyderabad, Telangana, providing Full Truck Load (FTL) and domestic cargo delivery services across India (minimum 1,000 kg per shipment). We focus strictly on heavy truck movements, offering dedicated vehicle capacity for businesses that require dependable freight transportation.
               </p>
 
               <p className="text-gray-700 leading-relaxed text-sm sm:text-base">

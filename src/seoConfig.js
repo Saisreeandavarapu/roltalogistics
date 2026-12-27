@@ -8,12 +8,16 @@ export const SITE_URL = 'https://roltalogistics.com';
 
 export const BUSINESS_INFO = {
   name: 'roltaLogistics',
-  legalName: 'Rolta Logistics',
-  telephone: '+91 77831589',
+  legalName: 'Rolta Logistics Private Limited',
+  telephone: '+91 9177831589',
+  secondaryTelephone: '+91 8309830737',
   phoneDisplay: '9177831589',
+  email: 'roltalogistics@gmail.com',
   address: {
+    streetAddress: 'No. 1, 9-1-1UG, 1-56, HUDA Colony, Lakmiguda, Katedhan',
     addressLocality: 'Hyderabad',
     addressRegion: 'Telangana',
+    postalCode: '500077',
     addressCountry: 'IN',
   },
   geo: {
@@ -67,14 +71,17 @@ export function getOrganizationSchema() {
         'image': `${SITE_URL}/og-image.png`,
         'description': DEFAULT_SEO.description,
         'telephone': BUSINESS_INFO.telephone,
+        'email': BUSINESS_INFO.email,
         'hasMap': BUSINESS_INFO.mapsUrl,
         'priceRange': BUSINESS_INFO.priceRange,
         'currenciesAccepted': BUSINESS_INFO.currenciesAccepted,
         'paymentAccepted': BUSINESS_INFO.paymentAccepted,
         'address': {
           '@type': 'PostalAddress',
+          'streetAddress': BUSINESS_INFO.address.streetAddress,
           'addressLocality': BUSINESS_INFO.address.addressLocality,
           'addressRegion': BUSINESS_INFO.address.addressRegion,
+          'postalCode': BUSINESS_INFO.address.postalCode,
           'addressCountry': BUSINESS_INFO.address.addressCountry,
         },
         'geo': {

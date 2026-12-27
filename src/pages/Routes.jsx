@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import RouteCard from '../components/RouteCard';
 import RouteNetwork from '../components/RouteNetwork';
+import RateCardSection from '../components/RateCardSection';
 import CTASection from '../components/CTASection';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import SEO from '../components/SEO';
@@ -257,6 +258,9 @@ export default function Routes() {
 
         </div>
       </section>
+
+      {/* Domestic Delivery Rate Card */}
+      <RateCardSection />
 
       {/* CTA Section */}
       <CTASection />

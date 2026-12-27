@@ -1,9 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, MapPin, ExternalLink, Truck, ShieldCheck, Route } from 'lucide-react';
+import { Phone, Mail, MapPin, ExternalLink, Truck, ShieldCheck, Route } from 'lucide-react';
 import logoWhiteImg from '../assets/logo/logo-white.png';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import { BUSINESS_INFO } from '../seoConfig';
+import { CONTACT_CONFIG } from '../config/contactConfig';
 
 export default function Footer() {
   const [footerRef, isVisible] = useScrollReveal({ threshold: 0.1 });
@@ -176,14 +177,38 @@ export default function Footer() {
             <h3 className="text-sm font-bold tracking-wider text-[#F6DE50] uppercase mb-4 pb-2 border-b border-gray-800">
               Contact Us
             </h3>
-            <div className="space-y-3.5 text-sm">
-              <a
-                href="tel:9177831589"
-                className="flex items-center text-gray-300 hover:text-[#F6DE50] transition-colors group"
-              >
-                <Phone className="w-4 h-4 mr-2.5 text-[#F6DE50] shrink-0" />
-                <span className="font-semibold">9177831589</span>
-              </a>
+            <div className="space-y-3 text-sm">
+              <p className="text-xs font-extrabold text-white tracking-wide">
+                {CONTACT_CONFIG.legalName}
+              </p>
+
+              <p className="text-xs text-gray-400 leading-relaxed">
+                Regd. Office: {CONTACT_CONFIG.registeredOffice}
+              </p>
+
+              <div className="space-y-1.5 pt-0.5">
+                <a
+                  href={CONTACT_CONFIG.phoneTel}
+                  className="flex items-center text-gray-300 hover:text-[#F6DE50] transition-colors group"
+                >
+                  <Phone className="w-3.5 h-3.5 mr-2.5 text-[#F6DE50] shrink-0" />
+                  <span className="font-semibold text-xs sm:text-sm">{CONTACT_CONFIG.phoneDisplay}</span>
+                </a>
+                <a
+                  href={CONTACT_CONFIG.secondaryPhoneTel}
+                  className="flex items-center text-gray-300 hover:text-[#F6DE50] transition-colors group"
+                >
+                  <Phone className="w-3.5 h-3.5 mr-2.5 text-[#F6DE50] shrink-0" />
+                  <span className="font-semibold text-xs sm:text-sm">{CONTACT_CONFIG.secondaryPhoneDisplay}</span>
+                </a>
+                <a
+                  href={`mailto:${CONTACT_CONFIG.email}`}
+                  className="flex items-center text-gray-300 hover:text-[#F6DE50] transition-colors group"
+                >
+                  <Mail className="w-3.5 h-3.5 mr-2.5 text-[#F6DE50] shrink-0" />
+                  <span className="font-medium text-xs sm:text-sm break-all">{CONTACT_CONFIG.email}</span>
+                </a>
+              </div>
 
               <div className="pt-2">
                 <a
@@ -197,10 +222,6 @@ export default function Footer() {
                   <ExternalLink className="w-3 h-3 ml-2 opacity-70" />
                 </a>
               </div>
-
-              <p className="text-xs text-gray-400 pt-2 leading-normal">
-                Serving all major commercial corridors across India with specialized daily movement.
-              </p>
             </div>
           </div>
         </div>
@@ -208,12 +229,14 @@ export default function Footer() {
 
       {/* Copyright Bar */}
       <div className="border-t border-gray-800 bg-[#090d15] py-6 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center text-xs text-gray-400 space-y-3 sm:space-y-0">
-          <p>© 2026 roltaLogistics. All rights reserved.</p>
-          <div className="flex items-center space-x-6 text-gray-400">
-            <span>Full Truck Load Logistics</span>
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center text-xs text-gray-400 space-y-3 sm:space-y-0 text-center sm:text-left">
+          <p>© 2026 {CONTACT_CONFIG.legalName}. All rights reserved.</p>
+          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-gray-400">
+            <span>Reliable Logistics</span>
             <span>•</span>
-            <span>All Over India Coverage</span>
+            <span>On-Time Delivery Across India</span>
+            <span>•</span>
+            <span>Subject to Standard Terms</span>
           </div>
         </div>
       </div>

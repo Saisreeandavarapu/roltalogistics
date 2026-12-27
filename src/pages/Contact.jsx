@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, MapPin, ExternalLink, ShieldCheck, Truck, ArrowRight, CheckCircle2, MessageSquare, Building2, Globe, Route } from 'lucide-react';
+import { Phone, Mail, MapPin, ExternalLink, ShieldCheck, Truck, ArrowRight, CheckCircle2, MessageSquare, Building2, Globe, Route } from 'lucide-react';
 import ContactForm from '../components/ContactForm';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import SEO from '../components/SEO';
@@ -104,7 +104,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-[11px] font-bold text-gray-400 uppercase tracking-wider">Company</p>
-                    <p className="text-sm font-extrabold text-[#111827]">{CONTACT_CONFIG.companyName}</p>
+                    <p className="text-sm font-extrabold text-[#111827]">{CONTACT_CONFIG.legalName}</p>
+                    <p className="text-xs text-gray-500">{CONTACT_CONFIG.companyName} • On Time Delivery</p>
                   </div>
                 </div>
 
@@ -116,7 +117,7 @@ export default function Contact() {
                   <div>
                     <p className="text-[11px] font-bold text-gray-400 uppercase tracking-wider">Service</p>
                     <p className="text-sm font-extrabold text-[#111827]">{CONTACT_CONFIG.service}</p>
-                    <p className="text-xs text-gray-500">Dedicated vehicles • Zero transshipment</p>
+                    <p className="text-xs text-gray-500">Minimum 1000 kg per shipment • Dedicated vehicles</p>
                   </div>
                 </div>
 
@@ -138,22 +139,38 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-[11px] font-bold text-gray-400 uppercase tracking-wider">Phone</p>
-                    <div className="flex flex-wrap items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                       <a
                         href={CONTACT_CONFIG.phoneTel}
-                        className="text-base font-extrabold text-[#111827] hover:text-[#2567A8] transition-colors"
-                      >
-                        {CONTACT_CONFIG.phoneDisplayLegacy}
-                      </a>
-                      <span className="text-xs text-gray-400">/</span>
-                      <a
-                        href={CONTACT_CONFIG.phoneTel}
-                        className="text-base font-extrabold text-[#111827] hover:text-[#2567A8] transition-colors"
+                        className="text-sm sm:text-base font-extrabold text-[#111827] hover:text-[#2567A8] transition-colors"
                       >
                         {CONTACT_CONFIG.phoneDisplay}
                       </a>
+                      <span className="text-xs text-gray-400">/</span>
+                      <a
+                        href={CONTACT_CONFIG.secondaryPhoneTel}
+                        className="text-sm sm:text-base font-extrabold text-[#111827] hover:text-[#2567A8] transition-colors"
+                      >
+                        {CONTACT_CONFIG.secondaryPhoneDisplay}
+                      </a>
                     </div>
-                    <p className="text-xs text-gray-500 mt-0.5">Direct line for transport planning</p>
+                    <p className="text-xs text-gray-500 mt-0.5">Direct lines for transport planning & booking</p>
+                  </div>
+                </div>
+
+                {/* Email */}
+                <div className="flex items-start space-x-3.5">
+                  <div className="p-2.5 bg-[#F7F9FC] border border-gray-200 text-[#2567A8] shrink-0">
+                    <Mail className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="text-[11px] font-bold text-gray-400 uppercase tracking-wider">Email</p>
+                    <a
+                      href={`mailto:${CONTACT_CONFIG.email}`}
+                      className="text-sm font-extrabold text-[#111827] hover:text-[#2567A8] transition-colors break-all"
+                    >
+                      {CONTACT_CONFIG.email}
+                    </a>
                   </div>
                 </div>
 
@@ -244,21 +261,23 @@ export default function Contact() {
               </div>
 
               {/* Office Location Box */}
-              <div className="bg-white border border-gray-200 p-6 shadow-xs flex items-center justify-between">
-                <div className="flex items-center space-x-3">
-                  <div className="p-2.5 bg-[#F7F9FC] border border-gray-200 text-[#2567A8]">
+              <div className="bg-white border border-gray-200 p-6 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="flex items-start space-x-3">
+                  <div className="p-2.5 bg-[#F7F9FC] border border-gray-200 text-[#2567A8] shrink-0">
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="text-[11px] font-bold text-gray-400 uppercase tracking-wider">Hyderabad Office</p>
-                    <p className="text-xs font-bold text-[#111827]">Central Logistics Hub, Hyderabad</p>
+                    <p className="text-[11px] font-bold text-gray-400 uppercase tracking-wider">Registered Office</p>
+                    <p className="text-xs font-bold text-[#111827] leading-relaxed mt-0.5">
+                      {CONTACT_CONFIG.registeredOffice}
+                    </p>
                   </div>
                 </div>
                 <a
                   href={CONTACT_CONFIG.mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center text-xs font-bold text-[#2567A8] hover:underline"
+                  className="inline-flex items-center text-xs font-bold text-[#2567A8] hover:underline shrink-0"
                 >
                   <span>Google Maps</span>
                   <ExternalLink className="w-3.5 h-3.5 ml-1" />

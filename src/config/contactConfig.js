@@ -20,6 +20,7 @@
 
 export const CONTACT_CONFIG = {
   companyName: 'roltaLogistics',
+  legalName: 'ROLTA LOGISTICS PRIVATE LIMITED',
   service: 'Full Truck Load Transportation',
   coverage: 'Pan-India',
 
@@ -30,9 +31,15 @@ export const CONTACT_CONFIG = {
   phoneDisplay: '+91 9177831589',
   phoneDisplayLegacy: '+91 77831589',
   phoneTel: 'tel:+919177831589',
+  secondaryPhoneDisplay: '+91 8309830737',
+  secondaryPhoneTel: 'tel:+918309830737',
 
-  // Email address
-  email: 'contact@roltalogistics.com',
+  // Official Email address
+  email: 'roltalogistics@gmail.com',
+
+  // Registered Office Address
+  registeredOffice:
+    'No. 1, 9-1-1UG, 1-56, HUDA Colony, Lakmiguda, Katedhan, Hyderabad - 500077, T.S.',
 
   // Coverage routes
   routes: [

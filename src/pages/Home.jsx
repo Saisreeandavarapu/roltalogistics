@@ -4,6 +4,7 @@ import { ArrowRight, CheckCircle2, MapPin, Truck, ShieldCheck, Route } from 'luc
 import Hero from '../components/Hero';
 import RouteCard from '../components/RouteCard';
 import RouteNetwork from '../components/RouteNetwork';
+import RateCardSection from '../components/RateCardSection';
 import ProcessSection from '../components/ProcessSection';
 import CTASection from '../components/CTASection';
 import trustedTruckImg from '../assets/images/hero_truck_warehouse.png';
@@ -290,7 +291,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. Process Section */}
+      {/* 5. Domestic Delivery Rate Card */}
+      <RateCardSection />
+
+      {/* 6. Process Section */}
       <ProcessSection />
 
       {/* 6. CTA Section */}
